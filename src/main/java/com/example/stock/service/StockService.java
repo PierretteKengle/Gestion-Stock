@@ -3,7 +3,10 @@ package com.example.stock.service;
 import com.example.stock.dto.CommandeMessage;
 import com.example.stock.entity.Produit;
 import com.example.stock.entity.ProduitRepository;
+import org.springframework.stereotype.Service;
 
+
+@Service
 public class StockService {
 
     private final ProduitRepository produitRepository;
